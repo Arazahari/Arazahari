@@ -11,5 +11,6 @@ also shipped:
 building in public, no hype:
 - x: [@ahari_araz](https://x.com/ahari_araz)
 - linkedin: [arazaahari](https://www.linkedin.com/in/arazaahari/)
+- resume: [view my cv](https://drive.google.com/file/d/1J71UVFZlzrjsI9Qp5wisnvZP9kMXmdoI/view?usp=sharing)
 
 just in case you wanna hit me up: [araz.a.ahari@gmail.com](mailto:araz.a.ahari@gmail.com)
