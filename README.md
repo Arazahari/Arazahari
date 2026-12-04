@@ -6,6 +6,7 @@ currently building **[vidaro studio](https://vidarostudio.com)**, an all in one 
 
 also shipped:
 - **[vyral](https://apps.apple.com/it/app/ai-image-to-video-vyral/id6752216817?l=en-GB)**: ai image to video app for iphone. turn a photo or a prompt into a video, edit or restyle videos. (Image generation shipping soon!)
+- ** + plus couple more iOS Apps!
 
 building in public, no hype:
 - x: [@ahari_araz](https://x.com/ahari_araz)
